@@ -20,7 +20,7 @@
    "polymarket_url": "https://polymarket.com/event/bkligend-bil-bar-2026-12-20",
    "polymarket_ask": 0.5,
    "polymarket_mid": 0.435,
-   "polymarket_liquidity": 763
+   "polymarket_liquidity": 820
   },
   {
    "match_id": 3946757,
@@ -41,9 +41,9 @@
    "recorded": "2026-12-18T11:15:20+09:00",
    "url": "https://live2sport.com/Soccer.php/Verona---Cremonese/398475/",
    "polymarket_url": "https://polymarket.com/event/itsb-ver-cre-2026-12-18",
-   "polymarket_ask": 0.51,
-   "polymarket_mid": 0.505,
-   "polymarket_liquidity": 61955
+   "polymarket_ask": 0.23,
+   "polymarket_mid": 0.225,
+   "polymarket_liquidity": 62721
   },
   {
    "match_id": 3955237,
@@ -83,9 +83,9 @@
    "recorded": "2026-12-18T11:15:25+09:00",
    "url": "https://live2sport.com/Soccer.php/Roma---Juventus/216144/",
    "polymarket_url": "https://polymarket.com/event/sea-rom-juv-2026-12-19",
-   "polymarket_ask": 0.51,
-   "polymarket_mid": 0.505,
-   "polymarket_liquidity": 288642
+   "polymarket_ask": 0.24,
+   "polymarket_mid": 0.235,
+   "polymarket_liquidity": 264813
   },
   {
    "match_id": 3951182,
@@ -108,7 +108,7 @@
    "polymarket_url": "https://polymarket.com/event/por-nac-mor-2026-12-20",
    "polymarket_ask": 0.37,
    "polymarket_mid": 0.36,
-   "polymarket_liquidity": 18046
+   "polymarket_liquidity": 18715
   }
  ]
 }
