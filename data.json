@@ -1,0 +1,21 @@
+{
+ "bankroll_start": 100,
+ "picks": [
+  {
+   "match_id": 3954985,
+   "sport": "basketball",
+   "league": "Spanish ACB League",
+   "match": "Bilbao Basket vs Barcelona",
+   "kickoff": "2026-12-20T16:00:00Z",
+   "pick": "home",
+   "odds": 2.16,
+   "model_prob": 0.505,
+   "ev": 0.091,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-18T10:44:51+09:00"
+  }
+ ]
+}

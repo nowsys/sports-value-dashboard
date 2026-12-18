@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스포츠 가치베팅 모의분석 대시보드</title>
+<meta name="description" content="해외 스포츠 경기에서 모델 확률과 시장 배당을 비교해 기대값이 플러스인 픽만 가상 자금으로 기록·정산하는 모의분석 실험">
+<style>
+:root{--bg:#0b0e13;--card:#141a22;--card2:#1a212c;--line:#232d3a;--text:#e8edf3;--muted:#93a1b3;--up:#2ebd85;--down:#f6465d;--accent:#f0b90b;--blue:#4c8dff}
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:0;background:radial-gradient(900px 400px at 50% -100px,#16202e,var(--bg));color:var(--text)}
+main{max-width:920px;margin:0 auto;padding:22px 16px 56px}
+header{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:8px}
+h1{font-size:22px;margin:0}.sub{color:var(--muted);font-size:13px;margin-top:4px}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--up);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,189,133,.5)}70%{box-shadow:0 0 0 7px rgba(46,189,133,0)}100%{box-shadow:0 0 0 0 rgba(46,189,133,0)}}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:18px}
+.hero{margin-top:16px}
+.label{font-size:12px;color:var(--muted);letter-spacing:.04em}
+.bankroll{font-size:38px;font-weight:800;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.ret{font-size:16px;font-weight:700}.up{color:var(--up)}.down{color:var(--down)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px}
+.stat .v{font-size:20px;font-weight:750;margin-top:4px;font-variant-numeric:tabular-nums}
+.stat .d{font-size:12px;color:var(--muted);margin-top:2px}
+h2{font-size:16px;margin:26px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+th{color:var(--muted);font-weight:600;text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+td{padding:9px 6px;border-bottom:1px solid #1b232f;text-align:right;vertical-align:top}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.win{background:rgba(46,189,133,.15);color:var(--up)}.lose{background:rgba(246,70,93,.15);color:var(--down)}
+.open{background:rgba(240,185,11,.14);color:var(--accent)}
+canvas{width:100%;height:180px;display:block}
+.note{color:var(--muted);font-size:12.5px;line-height:1.65;margin-top:14px}
+.rules{margin:0;padding-left:18px;line-height:1.8;font-size:14px}
+.rules b{color:var(--accent)}
+footer{color:var(--muted);font-size:12px;margin-top:30px;line-height:1.7}
+a{color:var(--blue);text-decoration:none}
+.match{font-weight:650}.league{color:var(--muted);font-size:11.5px}
+@media(max-width:640px){.bankroll{font-size:32px}table{font-size:12.5px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><h1>⚽ 스포츠 가치베팅 모의분석</h1>
+  <div class="sub">모델 확률 vs 시장 배당 — 기대값이 플러스인 픽만 가상 자금으로 기록·정산하는 실험</div></div>
+  <div class="live"><span class="dot"></span><span id="updated">불러오는 중…</span></div>
+</header>
+
+<section class="card hero">
+  <div class="label">가상 뱅크롤 (시작 100유닛 · 픽당 1유닛)</div>
+  <div class="bankroll" id="bankroll">—</div>
+  <div class="ret" id="ret">—</div>
+  <canvas id="curve" width="800" height="360"></canvas>
+  <div class="note" style="margin-top:2px">누적 손익 곡선: 정산된 픽 순서대로의 뱅크롤 변화</div>
+</section>
+
+<section class="grid" id="stats"></section>
+
+<h2>픽 기록 <span style="color:var(--muted);font-size:12px;font-weight:400">· 기대값 +8% 이상만 기록</span></h2>
+<div class="card" style="padding:6px 14px"><table id="pickTable"></table></div>
+
+<h2>실험 규칙</h2>
+<div class="card">
+  <ul class="rules">
+    <li>대상: 해외 <b>축구 · 농구 · 테니스</b> 주요 리그 경기</li>
+    <li>모델 확률과 시장 배당을 비교해 <b>기대값 +8% 이상</b>인 픽만 기록</li>
+    <li>배당 범위 <b>1.5 ~ 4.0</b>, 픽당 가상 <b>1유닛</b> 고정 (뱅크롤 100유닛 시작)</li>
+    <li>경기 종료 후 실제 결과로 정산해 승률·ROI를 누적 검증</li>
+    <li>실제 구매는 하지 않음 — "시장보다 나은 확률을 찾을 수 있는가"를 숫자로 확인하는 실험</li>
+  </ul>
+</div>
+
+<footer>
+  모의분석입니다. 실제 돈이 오가지 않으며, 수익을 보장하지 않습니다.<br>
+  모델 확률은 외부 데이터 제공처의 추정치를 사용하며, 시장 배당 역시 수집 시점 기준이라 실제 구매 가능 배당과 다를 수 있습니다.
+  표본이 적을 때는 승률·ROI가 크게 흔들리니, 수십 픽 이상 쌓인 뒤의 숫자로 판단하세요.
+</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=(n,d=2)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const signed=(n,d=2)=>(n>=0?'+':'')+fmt(n,d);
+const cls=n=>n>=0?'up':'down';
+const PICK={home:'홈 승',away:'원정 승',draw:'무승부'};
+
+function drawCurve(points,start){
+  const c=$('curve'),x=c.getContext('2d'),W=c.width,H=c.height,pad=30;
+  x.clearRect(0,0,W,H); if(points.length<2){
+    x.fillStyle='#93a1b3';x.font='22px system-ui';
+    x.fillText('정산된 픽이 쌓이면 곡선이 그려져요',pad,H/2);return;
+  }
+  const vals=points,min=Math.min(...vals,start),max=Math.max(...vals,start),rg=(max-min)||1;
+  const px=i=>pad+i*(W-2*pad)/(vals.length-1), py=v=>H-pad-(v-min)/rg*(H-2*pad);
+  x.strokeStyle='rgba(147,161,179,.35)';x.setLineDash([5,5]);x.beginPath();x.moveTo(pad,py(start));x.lineTo(W-pad,py(start));x.stroke();x.setLineDash([]);
+  const last=vals[vals.length-1],col=last>=start?'#2ebd85':'#f6465d';
+  const grad=x.createLinearGradient(0,0,0,H);grad.addColorStop(0,col+'55');grad.addColorStop(1,col+'00');
+  x.beginPath();vals.forEach((v,i)=>i?x.lineTo(px(i),py(v)):x.moveTo(px(i),py(v)));
+  x.lineTo(px(vals.length-1),H-pad);x.lineTo(px(0),H-pad);x.closePath();x.fillStyle=grad;x.fill();
+  x.beginPath();vals.forEach((v,i)=>i?x.lineTo(px(i),py(v)):x.moveTo(px(i),py(v)));
+  x.strokeStyle=col;x.lineWidth=3;x.lineJoin='round';x.stroke();
+  x.fillStyle=col;x.beginPath();x.arc(px(vals.length-1),py(last),5,0,7);x.fill();
+  x.fillStyle='#93a1b3';x.font='20px system-ui';
+  x.fillText(fmt(max,1)+'u',pad,22);x.fillText(fmt(min,1)+'u',pad,H-6);
+}
+
+async function render(){
+  let d;
+  try{d=await fetch('data.json?t='+Date.now()).then(r=>r.json());}
+  catch(e){$('updated').textContent='data.json을 불러오지 못했어요';return;}
+  const start=d.bankroll_start??100, picks=d.picks||[];
+  const settled=picks.filter(p=>p.result!=null);
+  const open=picks.filter(p=>p.result==null);
+  const wins=settled.filter(p=>p.won).length;
+  const pnl=settled.reduce((s,p)=>s+(p.pnl||0),0);
+  const bankroll=start+pnl, ret=pnl/start*100;
+  const avgEv=picks.length?picks.reduce((s,p)=>s+(p.ev||0),0)/picks.length:0;
+  const roi=settled.length?pnl/settled.length*100:null;
+
+  $('bankroll').textContent=fmt(bankroll)+' 유닛';
+  $('ret').innerHTML=`<span class="${cls(ret)}">${signed(ret)}%</span> <span style="color:var(--muted);font-weight:400;font-size:13px">누적 손익 ${signed(pnl)}유닛 · 가상 자금</span>`;
+
+  const pts=[start];let acc=start;
+  for(const p of settled){acc+=p.pnl||0;pts.push(acc);}
+  drawCurve(pts,start);
+
+  const stats=[
+    ['정산 픽',settled.length+'건',settled.length?`승 ${wins} · 패 ${settled.length-wins}`:'아직 정산 없음'],
+    ['승률',settled.length?Math.round(wins/settled.length*100)+'%':'—','정산 픽 기준'],
+    ['진행 중 픽',open.length+'건','경기 결과 대기 중'],
+    ['평균 기대값',picks.length?signed(avgEv*100,1)+'%':'—','기록된 전체 픽 기준'],
+    ['ROI',roi==null?'—':signed(roi,1)+'%','픽당 1유닛 기준'],
+  ];
+  $('stats').innerHTML=stats.map(([l,v,dd])=>`<div class="card stat"><div class="label">${l}</div><div class="v">${v}</div><div class="d">${dd}</div></div>`).join('');
+
+  $('pickTable').innerHTML='<tr><th>경기</th><th>킥오프</th><th>선택</th><th>배당</th><th>모델 확률</th><th>기대값</th><th>결과</th></tr>'+
+    ([...picks].reverse().map(p=>{
+      let badge;
+      if(p.result==null)badge='<span class="badge open">진행 중</span>';
+      else if(p.won)badge=`<span class="badge win">적중 ${signed(p.pnl)}u</span>`;
+      else badge=`<span class="badge lose">미적중 ${signed(p.pnl)}u</span>`;
+      const ko=p.kickoff?new Date(p.kickoff).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'-';
+      return `<tr><td><span class="match">${p.match}</span><br><span class="league">${p.league||''}</span></td><td>${ko}</td><td>${PICK[p.pick]||p.pick}</td><td>${fmt(p.odds)}</td><td>${fmt((p.model_prob||0)*100,1)}%</td><td class="${cls(p.ev||0)}">${signed((p.ev||0)*100,1)}%</td><td>${badge}</td></tr>`;
+    }).join('')||'<tr><td colspan="7" style="text-align:left;color:var(--muted)">아직 기록된 픽이 없어요</td></tr>');
+
+  $('updated').textContent='갱신 '+new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+}
+render(); setInterval(render,60000);
+</script>
+</body>
+</html>
