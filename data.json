@@ -16,7 +16,11 @@
    "won": null,
    "pnl": null,
    "recorded": "2026-12-18T10:44:51+09:00",
-   "url": "https://live2sport.com/Basketball.php/Bilbao-Basket---Barcelona/90774/"
+   "url": "https://live2sport.com/Basketball.php/Bilbao-Basket---Barcelona/90774/",
+   "polymarket_url": "https://polymarket.com/event/bkligend-bil-bar-2026-12-20",
+   "polymarket_ask": 0.5,
+   "polymarket_mid": 0.435,
+   "polymarket_liquidity": 763
   }
  ]
 }
