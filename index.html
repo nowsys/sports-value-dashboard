@@ -148,7 +148,7 @@ async function render(){
       else if(p.won)badge=`<span class="badge win">적중 ${signed(p.pnl)}u</span>`;
       else badge=`<span class="badge lose">미적중 ${signed(p.pnl)}u</span>`;
       const ko=p.kickoff?new Date(p.kickoff).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'-';
-      return `<tr><td>${p.url?`<a href="${p.url}" target="_blank" rel="noopener"><span class="match">${p.match}</span></a>`:`<span class="match">${p.match}</span>`}<br><span class="league">${p.league||''}</span> · <a href="https://polymarket.com/search?q=${encodeURIComponent(p.match.replace(' vs ',' '))}" target="_blank" rel="noopener" style="font-size:11.5px">폴리마켓에서 이 경기</a></td><td>${ko}</td><td>${PICK[p.pick]||p.pick}</td><td>${fmt(p.odds)}</td><td>${fmt((p.model_prob||0)*100,1)}%</td><td class="${cls(p.ev||0)}">${signed((p.ev||0)*100,1)}%</td><td>${badge}</td></tr>`;
+      return `<tr><td>${p.url?`<a href="${p.url}" target="_blank" rel="noopener"><span class="match">${p.match}</span></a>`:`<span class="match">${p.match}</span>`}<br><span class="league">${p.league||''}</span>${p.polymarket_url?` · <a href="${p.polymarket_url}" target="_blank" rel="noopener" style="font-size:11.5px">폴리마켓 이 경기${p.polymarket_ask?` (선택 쪽 매수가 ${Math.round(p.polymarket_ask*100)}¢)`:''}</a>`:''}</td><td>${ko}</td><td>${PICK[p.pick]||p.pick}</td><td>${fmt(p.odds)}</td><td>${fmt((p.model_prob||0)*100,1)}%</td><td class="${cls(p.ev||0)}">${signed((p.ev||0)*100,1)}%</td><td>${badge}</td></tr>`;
     }).join('')||'<tr><td colspan="7" style="text-align:left;color:var(--muted)">아직 기록된 픽이 없어요</td></tr>');
 
   $('updated').textContent='갱신 '+new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
