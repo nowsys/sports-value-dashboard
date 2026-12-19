@@ -35,9 +35,9 @@
    "blended_prob": 0.3,
    "ev": 0.191,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "draw",
+   "won": false,
+   "pnl": -1.0,
    "recorded": "2026-12-18T11:15:20+09:00",
    "url": "https://live2sport.com/Soccer.php/Verona---Cremonese/398475/",
    "polymarket_url": "https://polymarket.com/event/itsb-ver-cre-2026-12-18",
@@ -109,6 +109,29 @@
    "polymarket_ask": 0.37,
    "polymarket_mid": 0.36,
    "polymarket_liquidity": 18715
+  },
+  {
+   "match_id": 3947878,
+   "sport": "soccer",
+   "league": "English Premier League",
+   "match": "Liverpool vs Tottenham Hotspur",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "pick": "away",
+   "odds": 3.98,
+   "model_prob": 0.231,
+   "elo_prob": 0.329,
+   "blended_prob": 0.28,
+   "ev": 0.114,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-19T10:27:57+09:00",
+   "url": "https://live2sport.com/Soccer.php/Liverpool---Tottenham-Hotspur/78972/",
+   "polymarket_url": "https://polymarket.com/event/epl-liv-tot-2026-12-19",
+   "polymarket_ask": 0.24,
+   "polymarket_mid": 0.235,
+   "polymarket_liquidity": 618102
   }
  ]
 }
