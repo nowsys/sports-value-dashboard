@@ -36,6 +36,9 @@ canvas{width:100%;height:180px;display:block}
 .rules b{color:var(--accent)}
 footer{color:var(--muted);font-size:12px;margin-top:30px;line-height:1.7}
 a{color:var(--blue);text-decoration:none}
+.footer-links{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--muted)}
+.coffee-btn{display:inline-flex;align-items:center;gap:6px;background:#ffdd00;color:#000;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;text-decoration:none}
+.footer-link{color:var(--blue);text-decoration:none;font-weight:600}
 .match{font-weight:650}.league{color:var(--muted);font-size:11.5px}
 @media(max-width:640px){.bankroll{font-size:32px}table{font-size:12.5px}}
 </style>
@@ -91,7 +94,16 @@ a{color:var(--blue);text-decoration:none}
   모의분석입니다. 실제 돈이 오가지 않으며, 수익을 보장하지 않습니다.<br>
   모델 확률은 외부 데이터 제공처의 추정치를 사용하며, 시장 배당 역시 수집 시점 기준이라 실제 구매 가능 배당과 다를 수 있습니다.
   표본이 적을 때는 승률·ROI가 크게 흔들리니, 수십 픽 이상 쌓인 뒤의 숫자로 판단하세요.<br>
-  파동 신호: <a href="https://wave-radar-pi.vercel.app" target="_blank" rel="noopener">WaveRadar</a> · 검증 패키지: <a href="https://nowsys.gumroad.com/l/turtle-40-20-v2-1" target="_blank" rel="noopener">터틀 40/20</a> · <a href="https://buymeacoffee.com/waveradar" target="_blank" rel="noopener">커피 한 잔 후원</a>
+  <div class="footer-links">
+    <span>만든 사람: <b style="color:var(--text)">3번고래추적자</b></span>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <a class="coffee-btn" href="https://buymeacoffee.com/waveradar" target="_blank" rel="noopener">☕ 커피 한 잔 후원</a>
+      <a class="footer-link" href="https://blog.naver.com/nowsys" target="_blank" rel="noopener">시황 블로그 보기 ↗</a>
+      <a class="footer-link" href="https://www.threads.com/@3whaletracker" target="_blank" rel="noopener">스레드 팔로우 ↗</a>
+      <a class="footer-link" href="https://wave-radar-pi.vercel.app" target="_blank" rel="noopener">WaveRadar ↗</a>
+      <a class="footer-link" href="https://nowsys.gumroad.com/l/turtle-40-20-v2-1" target="_blank" rel="noopener">터틀 40/20 ↗</a>
+    </div>
+  </div>
 </footer>
 </main>
 <script>
