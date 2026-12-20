@@ -178,6 +178,29 @@
    "polymarket_ask": 0.34,
    "polymarket_mid": 0.31,
    "polymarket_liquidity": 2026
+  },
+  {
+   "match_id": 3950897,
+   "sport": "soccer",
+   "league": "Coupe De France",
+   "match": "Fleury 91 vs Concarneau",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "pick": "home",
+   "odds": 2.55,
+   "model_prob": 0.393,
+   "elo_prob": 0.462,
+   "blended_prob": 0.427,
+   "ev": 0.09,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-20T13:53:38+09:00",
+   "url": "https://live2sport.com/Soccer.php/Fleury-91---Concarneau/757689/",
+   "polymarket_url": "https://polymarket.com/event/cde-f91-con-2026-12-20",
+   "polymarket_ask": 0.39,
+   "polymarket_mid": 0.38,
+   "polymarket_liquidity": 11860
   }
  ]
 }
