@@ -64,6 +64,16 @@ a{color:var(--blue);text-decoration:none}
 <h2>픽 기록 <span style="color:var(--muted);font-size:12px;font-weight:400">· 기대값 +8% 이상만 기록</span></h2>
 <div class="card" style="padding:6px 14px"><table id="pickTable"></table></div>
 
+<h2>가격 괴리 감시 기록 <span style="color:var(--muted);font-size:12px;font-weight:400">· 아비트라지(슈어벳)가 실제로 있는지 감시</span></h2>
+<div class="card">
+  <div class="note" style="margin-top:0">
+    해외 참고 배당(Live2Sport)과 폴리마켓 전 결과 매수가를 비교해요. 결과별로 두 곳 중 싼 쪽 가격(내재확률)을 골라 합산했을 때 <b>합계가 1보다 작아야</b> 이론상 어느 결과가 나와도 이익인 아비트라지가 성립해요. 합계가 1을 넘는 만큼이 시장 마진이에요.<br>
+    단, 참고 배당은 실제로 걸 수 있는 북메이커 가격이 아니고 폴리마켓은 국내 접속이 차단돼 있어, 합계가 1 아래로 내려가도 실행 가능한 슈어벳이라는 뜻은 아니에요. 이 기록은 "기회가 얼마나 없는지"를 숫자로 확인하는 감시 일지예요.
+  </div>
+  <div id="arbLatest" style="margin-top:12px"></div>
+  <table id="arbTable" style="margin-top:10px"></table>
+</div>
+
 <h2>모델 확률과 기대값, 무슨 뜻인가요?</h2>
 <div class="card"><div class="note">
 <b>모델 확률</b>은 "이 팀이 이길 확률"의 추정치예요. 외부 데이터 제공처의 예측과, 최근 21일 경기 결과로 직접 계산한 Elo 레이팅 확률을 50:50으로 섞어 써요. 두 모델이 반대 방향이면 픽에서 제외해요.<br><br>
@@ -171,6 +181,25 @@ async function render(){
       const ko=p.kickoff?new Date(p.kickoff).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'-';
       return `<tr><td>${p.url?`<a href="${p.url}" target="_blank" rel="noopener"><span class="match">${p.match}</span></a>`:`<span class="match">${p.match}</span>`}<br><span class="league">${p.league||''}</span>${p.polymarket_url?` · <a href="${p.polymarket_url}" target="_blank" rel="noopener" style="font-size:11.5px">폴리마켓 이 경기${p.polymarket_ask?` (선택 쪽 매수가 ${Math.round(p.polymarket_ask*100)}¢)`:''}</a>`:''}</td><td>${ko}</td><td>${PICK[p.pick]||p.pick}</td><td>${fmt(p.odds)}</td><td>${fmt((p.model_prob||0)*100,1)}%</td><td class="${cls(p.ev||0)}">${signed((p.ev||0)*100,1)}%</td><td>${badge}</td></tr>`;
     }).join('')||'<tr><td colspan="7" style="text-align:left;color:var(--muted)">아직 기록된 픽이 없어요</td></tr>');
+
+  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const arb=d.arb_watch||[];
+  if(!arb.length){
+    $('arbLatest').innerHTML='<div class="note">아직 감시 기록이 없어요.</div>';
+    $('arbTable').innerHTML='';
+  }else{
+    const last=arb[arb.length-1];
+    const when=new Date(last.scanned_at).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
+    const closest=(last.closest||[]).map(r=>
+      `<tr><td>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="match">${esc(r.match)}</span></a>`:`<span class="match">${esc(r.match)}</span>`}<br><span class="league">${esc(r.league||'')}</span>${r.polymarket_url?` · <a href="${esc(r.polymarket_url)}" target="_blank" rel="noopener" style="font-size:11.5px">폴리마켓 이 경기</a>`:''}</td><td>${fmt(r.sum,4)}</td><td>${r.sum<1?'<span class="badge win">합계 &lt; 1</span>':signed((r.sum-1)*100,1)+'% 부족'}</td></tr>`).join('');
+    $('arbLatest').innerHTML=
+      `<div class="label">최근 스캔 ${when} · 향후 ${last.horizon_hours||96}시간 주요 리그</div>`+
+      `<div style="margin-top:6px;font-size:14px;line-height:1.7">후보 ${last.candidates}경기 중 전 결과 가격 확인 ${last.full_priced}경기 · 아비트라지(합계&lt;1) <b>${last.arb_count}건</b> · 합계&lt;1.02 ${last.under_102}건<br>`+
+      `최저 합계 <b>${last.min_sum!=null?fmt(last.min_sum,4):'—'}</b> · 중앙값 ${last.median_sum!=null?fmt(last.median_sum,4):'—'} · 폴리마켓이 더 싼 쪽 ${last.pm_cheaper_ratio!=null?Math.round(last.pm_cheaper_ratio*100)+'%':'—'} (${last.pm_cheaper_sides}/${last.sides_compared}쪽)</div>`+
+      (closest?`<div class="label" style="margin-top:12px">가장 가까웠던 경기</div><table><tr><th>경기</th><th>최저 합계</th><th>1까지</th></tr>${closest}</table>`:'');
+    $('arbTable').innerHTML='<tr><th>스캔 시각</th><th>확인 경기</th><th>아비트라지</th><th>합계&lt;1.02</th><th>최저 합계</th><th>PM이 싼 비율</th></tr>'+
+      [...arb].reverse().slice(0,14).map(a=>`<tr><td>${new Date(a.scanned_at).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})}</td><td>${a.full_priced}/${a.candidates}</td><td>${a.arb_count}건</td><td>${a.under_102}건</td><td>${a.min_sum!=null?fmt(a.min_sum,4):'—'}</td><td>${a.pm_cheaper_ratio!=null?Math.round(a.pm_cheaper_ratio*100)+'%':'—'}</td></tr>`).join('');
+  }
 
   $('updated').textContent='갱신 '+new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
 }
