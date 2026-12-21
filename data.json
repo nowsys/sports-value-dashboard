@@ -280,5 +280,146 @@
    "recorded": "2026-12-21T10:28:04+09:00",
    "url": "https://live2sport.com/Basketball.php/Bucheon-KEB-Hana-Bank---Incheon-Shinhan-Bank-S-Birds/680634/"
   }
+ ],
+ "arb_watch": [
+  {
+   "scanned_at": "2026-12-21T15:15:24+09:00",
+   "horizon_hours": 96,
+   "candidates": 44,
+   "pm_found": 22,
+   "full_priced": 22,
+   "arb_count": 0,
+   "under_101": 0,
+   "under_102": 2,
+   "min_sum": 1.012,
+   "median_sum": 1.0332,
+   "pm_cheaper_ratio": 0.653,
+   "pm_cheaper_sides": 32,
+   "sides_compared": 49,
+   "closest": [
+    {
+     "sum": 1.012,
+     "sport": "soccer",
+     "league": "Liga Portugal",
+     "match": "Rio Ave vs Benfica",
+     "kickoff": "2026-12-21T18:45:00Z",
+     "l2s_odds": {
+      "home": 18.34,
+      "draw": 9.61,
+      "away": 1.11
+     },
+     "pm_ask": {
+      "home": 0.042,
+      "draw": 0.09,
+      "away": 0.88
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 251585,
+     "polymarket_url": "https://polymarket.com/event/por-rio-ben-2026-12-21",
+     "url": "https://live2sport.com/Soccer.php/Rio-Ave---Benfica/110957/"
+    },
+    {
+     "sum": 1.0148,
+     "sport": "basketball",
+     "league": "Euroleague",
+     "match": "Beşiktaş vs Fenerbahçe",
+     "kickoff": "2026-12-22T17:00:00Z",
+     "l2s_odds": {
+      "home": 2.12,
+      "away": 1.71
+     },
+     "pm_ask": {
+      "home": 0.43,
+      "away": 0.61
+     },
+     "best_src": {
+      "home": "PM",
+      "away": "L2S"
+     },
+     "pm_liquidity": 6474,
+     "polymarket_url": "https://polymarket.com/event/euroleague-besiktas-fenerbah-2026-12-22",
+     "url": "https://live2sport.com/Basketball.php/Be%C5%9Fikta%C5%9F---Fenerbah%C3%A7e/112254/"
+    },
+    {
+     "sum": 1.02,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Chelsea vs Aston Villa",
+     "kickoff": "2026-12-21T20:00:00Z",
+     "l2s_odds": {
+      "home": 2.08,
+      "draw": 3.83,
+      "away": 3.32
+     },
+     "pm_ask": {
+      "home": 0.47,
+      "draw": 0.26,
+      "away": 0.29
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 877573,
+     "polymarket_url": "https://polymarket.com/event/epl-che-ast-2026-12-21",
+     "url": "https://live2sport.com/Soccer.php/Chelsea---Aston-Villa/200035/"
+    },
+    {
+     "sum": 1.02,
+     "sport": "soccer",
+     "league": "Turkish Super League",
+     "match": "Trabzonspor vs Kocaelispor",
+     "kickoff": "2026-12-21T17:00:00Z",
+     "l2s_odds": {
+      "home": 1.47,
+      "draw": 4.49,
+      "away": 6.2
+     },
+     "pm_ask": {
+      "home": 0.66,
+      "draw": 0.21,
+      "away": 0.15
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 312158,
+     "polymarket_url": "https://polymarket.com/event/tur-tra-koc-2026-12-21",
+     "url": "https://live2sport.com/Soccer.php/Trabzonspor---Kocaelispor/3454277/"
+    },
+    {
+     "sum": 1.02,
+     "sport": "soccer",
+     "league": "Liga Portugal",
+     "match": "Famalicão vs Porto",
+     "kickoff": "2026-12-21T20:45:00Z",
+     "l2s_odds": {
+      "home": 7.89,
+      "draw": 4.63,
+      "away": 1.4
+     },
+     "pm_ask": {
+      "home": 0.11,
+      "draw": 0.21,
+      "away": 0.7
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 190857,
+     "polymarket_url": "https://polymarket.com/event/por-fam-por-2026-12-21",
+     "url": "https://live2sport.com/Soccer.php/Famalic%C3%A3o---Porto/651099/"
+    }
+   ]
+  }
  ]
 }
