@@ -199,12 +199,12 @@
    "polymarket_ask": 0.34,
    "polymarket_mid": 0.31,
    "polymarket_liquidity": 2026,
-   "last_odds": 3.16,
-   "last_odds_at": "2026-12-21T10:27:48+09:00",
+   "last_odds": 2.82,
+   "last_odds_at": "2026-12-22T10:27:47+09:00",
    "last_odds_status": "prematch",
-   "last_odds_hours_to_kickoff": 41.29,
-   "clv_pct": -0.32,
-   "pre_kickoff_odds": 3.16
+   "last_odds_hours_to_kickoff": 17.29,
+   "clv_pct": 11.7,
+   "pre_kickoff_odds": 2.82
   },
   {
    "match_id": 3950897,
@@ -274,11 +274,37 @@
    "blended_prob": 0.516,
    "ev": 0.089,
    "stake": 1,
+   "result": "away",
+   "won": false,
+   "pnl": -1.0,
+   "recorded": "2026-12-21T10:28:04+09:00",
+   "url": "https://live2sport.com/Basketball.php/Bucheon-KEB-Hana-Bank---Incheon-Shinhan-Bank-S-Birds/680634/",
+   "last_odds": 2.05,
+   "last_odds_at": "2026-12-22T10:27:48+09:00",
+   "last_odds_status": "finished"
+  },
+  {
+   "match_id": 3954069,
+   "sport": "basketball",
+   "league": "Eurocup",
+   "match": "Le Mans vs Cedevita Olimpija",
+   "kickoff": "2026-12-23T19:00:00Z",
+   "pick": "away",
+   "odds": 2.85,
+   "model_prob": 0.36,
+   "elo_prob": 0.416,
+   "blended_prob": 0.388,
+   "ev": 0.105,
+   "stake": 1,
    "result": null,
    "won": null,
    "pnl": null,
-   "recorded": "2026-12-21T10:28:04+09:00",
-   "url": "https://live2sport.com/Basketball.php/Bucheon-KEB-Hana-Bank---Incheon-Shinhan-Bank-S-Birds/680634/"
+   "recorded": "2026-12-22T10:28:09+09:00",
+   "url": "https://live2sport.com/Basketball.php/Le-Mans---Cedevita-Olimpija/3954069/",
+   "polymarket_url": "https://polymarket.com/event/bkeurocup-le-kk-2026-12-23",
+   "polymarket_ask": 0.35,
+   "polymarket_mid": 0.315,
+   "polymarket_liquidity": 597
   }
  ],
  "arb_watch": [
@@ -418,6 +444,136 @@
      "pm_liquidity": 190857,
      "polymarket_url": "https://polymarket.com/event/por-fam-por-2026-12-21",
      "url": "https://live2sport.com/Soccer.php/Famalic%C3%A3o---Porto/651099/"
+    }
+   ]
+  },
+  {
+   "scanned_at": "2026-12-22T10:28:27+09:00",
+   "horizon_hours": 96,
+   "candidates": 33,
+   "pm_found": 25,
+   "full_priced": 25,
+   "arb_count": 0,
+   "under_101": 1,
+   "under_102": 3,
+   "min_sum": 1.0037,
+   "median_sum": 1.03,
+   "pm_cheaper_ratio": 0.706,
+   "pm_cheaper_sides": 36,
+   "sides_compared": 51,
+   "closest": [
+    {
+     "sum": 1.0037,
+     "sport": "basketball",
+     "league": "Euroleague",
+     "match": "Maccabi Tel Aviv vs Anadolu Efes Pilsen",
+     "kickoff": "2026-12-23T19:05:00Z",
+     "l2s_odds": {
+      "home": 1.58,
+      "away": 2.36
+     },
+     "pm_ask": {
+      "home": 0.58,
+      "away": 0.45
+     },
+     "best_src": {
+      "home": "PM",
+      "away": "L2S"
+     },
+     "pm_liquidity": 2702,
+     "polymarket_url": "https://polymarket.com/event/euroleague-aviv1-efes-2026-12-23",
+     "url": "https://live2sport.com/Basketball.php/Maccabi-Tel-Aviv---Anadolu-Efes-Pilsen/911046/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "basketball",
+     "league": "Euroleague",
+     "match": "Hapoel Tel Aviv vs Partizan Belgrade",
+     "kickoff": "2026-12-22T18:45:00Z",
+     "l2s_odds": {
+      "home": 1.43,
+      "away": 2.82
+     },
+     "pm_ask": {
+      "home": 0.67,
+      "away": 0.34
+     },
+     "best_src": {
+      "home": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 19560,
+     "polymarket_url": "https://polymarket.com/event/euroleague-aviv-partizan-2026-12-22",
+     "url": "https://live2sport.com/Basketball.php/Hapoel-Tel-Aviv---Partizan-Belgrade/3533489/"
+    },
+    {
+     "sum": 1.0195,
+     "sport": "basketball",
+     "league": "Eurocup",
+     "match": "Basket Trento vs JL Bourg-en-Bresse",
+     "kickoff": "2026-12-22T18:00:00Z",
+     "l2s_odds": {
+      "home": 1.9,
+      "away": 1.82
+     },
+     "pm_ask": {
+      "home": 0.47,
+      "away": 0.56
+     },
+     "best_src": {
+      "home": "PM",
+      "away": "L2S"
+     },
+     "pm_liquidity": 8330,
+     "polymarket_url": "https://polymarket.com/event/bkeurocup-aqu-jl-2026-12-22",
+     "url": "https://live2sport.com/Basketball.php/Basket-Trento---JL-Bourg-en-Bresse/2837802/"
+    },
+    {
+     "sum": 1.02,
+     "sport": "soccer",
+     "league": "Liga Portugal",
+     "match": "Braga vs Académico de Viseu",
+     "kickoff": "2026-12-22T18:45:00Z",
+     "l2s_odds": {
+      "home": 1.41,
+      "draw": 4.64,
+      "away": 7.35
+     },
+     "pm_ask": {
+      "home": 0.7,
+      "draw": 0.2,
+      "away": 0.12
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 90081,
+     "polymarket_url": "https://polymarket.com/event/por-scb-acv-2026-12-22",
+     "url": "https://live2sport.com/Soccer.php/Braga---Acad%C3%A9mico-de-Viseu/3952535/"
+    },
+    {
+     "sum": 1.02,
+     "sport": "basketball",
+     "league": "Euroleague",
+     "match": "Beşiktaş vs Fenerbahçe",
+     "kickoff": "2026-12-22T17:00:00Z",
+     "l2s_odds": {
+      "home": 2.94,
+      "away": 1.4
+     },
+     "pm_ask": {
+      "home": 0.31,
+      "away": 0.71
+     },
+     "best_src": {
+      "home": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 17532,
+     "polymarket_url": "https://polymarket.com/event/euroleague-besiktas-fenerbah-2026-12-22",
+     "url": "https://live2sport.com/Basketball.php/Be%C5%9Fikta%C5%9F---Fenerbah%C3%A7e/112254/"
     }
    ]
   }
