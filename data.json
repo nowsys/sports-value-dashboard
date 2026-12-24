@@ -296,9 +296,9 @@
    "blended_prob": 0.388,
    "ev": 0.105,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "home",
+   "won": false,
+   "pnl": -1.0,
    "recorded": "2026-12-22T10:28:09+09:00",
    "url": "https://live2sport.com/Basketball.php/Le-Mans---Cedevita-Olimpija/3954069/",
    "polymarket_url": "https://polymarket.com/event/bkeurocup-le-kk-2026-12-23",
@@ -306,11 +306,34 @@
    "polymarket_mid": 0.315,
    "polymarket_liquidity": 597,
    "last_odds": 3.08,
-   "last_odds_at": "2026-12-23T10:27:44+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2026-12-24T10:27:44+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 17.54,
    "pre_kickoff_odds": 3.08,
    "clv_pct": -7.47
+  },
+  {
+   "match_id": 3955518,
+   "sport": "soccer",
+   "league": "English Premier League",
+   "match": "Newcastle United vs Manchester City",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "pick": "home",
+   "odds": 3.83,
+   "model_prob": 0.243,
+   "elo_prob": 0.427,
+   "blended_prob": 0.335,
+   "ev": 0.283,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-24T10:28:12+09:00",
+   "url": "https://live2sport.com/Soccer.php/Newcastle-United---Manchester-City/112285/",
+   "polymarket_url": "https://polymarket.com/event/epl-new-mac-2026-12-26",
+   "polymarket_ask": 0.25,
+   "polymarket_mid": 0.245,
+   "polymarket_liquidity": 344712
   }
  ],
  "arb_watch": [
@@ -707,6 +730,148 @@
      "pm_liquidity": 11996,
      "polymarket_url": "https://polymarket.com/event/bkeurocup-rey-max-2026-12-23",
      "url": "https://live2sport.com/Basketball.php/Venezia---Maxima-Roma/3909083/"
+    }
+   ]
+  },
+  {
+   "scanned_at": "2026-12-24T10:28:40+09:00",
+   "horizon_hours": 96,
+   "candidates": 55,
+   "pm_found": 41,
+   "full_priced": 37,
+   "arb_count": 0,
+   "under_101": 1,
+   "under_102": 16,
+   "min_sum": 1.007,
+   "median_sum": 1.02,
+   "pm_cheaper_ratio": 0.955,
+   "pm_cheaper_sides": 106,
+   "sides_compared": 111,
+   "closest": [
+    {
+     "sum": 1.007,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Tottenham Hotspur vs Bournemouth",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 2.23,
+      "draw": 3.61,
+      "away": 3.11
+     },
+     "pm_ask": {
+      "home": 0.43,
+      "draw": 0.28,
+      "away": 0.3
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "L2S",
+      "away": "PM"
+     },
+     "pm_liquidity": 240900,
+     "polymarket_url": "https://polymarket.com/event/epl-tot-bou-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Tottenham-Hotspur---Bournemouth/702687/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Everton vs Sunderland",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 1.86,
+      "draw": 3.51,
+      "away": 4.5
+     },
+     "pm_ask": {
+      "home": 0.52,
+      "draw": 0.28,
+      "away": 0.21
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 247246,
+     "polymarket_url": "https://polymarket.com/event/epl-eve-sun-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Everton---Sunderland/96608/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Ipswich Town vs Brentford",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 4.66,
+      "draw": 4.19,
+      "away": 1.69
+     },
+     "pm_ask": {
+      "home": 0.2,
+      "draw": 0.23,
+      "away": 0.58
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 330468,
+     "polymarket_url": "https://polymarket.com/event/epl-ips-bre-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Ipswich-Town---Brentford/488153/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English League Championship",
+     "match": "Sheffield United vs Middlesbrough",
+     "kickoff": "2026-12-26T12:30:00Z",
+     "l2s_odds": {
+      "home": 3.17,
+      "draw": 3.48,
+      "away": 2.18
+     },
+     "pm_ask": {
+      "home": 0.3,
+      "draw": 0.27,
+      "away": 0.44
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 29580,
+     "polymarket_url": "https://polymarket.com/event/elc-she-mid-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Sheffield-United---Middlesbrough/1366499/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English League Championship",
+     "match": "Charlton Athletic vs Southampton",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 3.73,
+      "draw": 3.72,
+      "away": 1.91
+     },
+     "pm_ask": {
+      "home": 0.25,
+      "draw": 0.25,
+      "away": 0.51
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 28569,
+     "polymarket_url": "https://polymarket.com/event/elc-cha-sot-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Charlton-Athletic---Southampton/3559506/"
     }
    ]
   }
