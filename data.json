@@ -333,7 +333,93 @@
    "polymarket_url": "https://polymarket.com/event/epl-new-mac-2026-12-26",
    "polymarket_ask": 0.25,
    "polymarket_mid": 0.245,
-   "polymarket_liquidity": 344712
+   "polymarket_liquidity": 344712,
+   "last_odds": 3.83,
+   "last_odds_at": "2026-12-25T10:27:50+09:00",
+   "last_odds_status": "prematch",
+   "last_odds_hours_to_kickoff": 42.54,
+   "pre_kickoff_odds": 3.83,
+   "clv_pct": 0.0
+  },
+  {
+   "match_id": 3957152,
+   "sport": "basketball",
+   "league": "NBA",
+   "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+   "kickoff": "2026-12-26T01:00:00Z",
+   "pick": "away",
+   "odds": 2.44,
+   "model_prob": 0.598,
+   "elo_prob": 0.442,
+   "blended_prob": 0.52,
+   "ev": 0.269,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-25T10:28:05+09:00",
+   "url": "https://live2sport.com/Basketball.php/Minnesota-Timberwolves---Oklahoma-City-Thunder/107838/"
+  },
+  {
+   "match_id": 3960382,
+   "sport": "basketball",
+   "league": "KBL",
+   "match": "Changwon LG Sakers vs Daegu KOGAS",
+   "kickoff": "2026-12-25T05:00:00Z",
+   "pick": "home",
+   "odds": 2.25,
+   "model_prob": 0.545,
+   "elo_prob": 0.579,
+   "blended_prob": 0.562,
+   "ev": 0.264,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-25T10:28:07+09:00",
+   "url": "https://live2sport.com/Basketball.php/Changwon-LG-Sakers---Daegu-KOGAS/182410/"
+  },
+  {
+   "match_id": 3957422,
+   "sport": "soccer",
+   "league": "English League Championship",
+   "match": "Portsmouth vs Watford",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "pick": "away",
+   "odds": 3.98,
+   "model_prob": 0.239,
+   "elo_prob": 0.306,
+   "blended_prob": 0.273,
+   "ev": 0.085,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-25T10:28:17+09:00",
+   "url": "https://live2sport.com/Soccer.php/Portsmouth---Watford/3368234/",
+   "polymarket_url": "https://polymarket.com/event/elc-por-wat-2026-12-26",
+   "polymarket_ask": 0.24,
+   "polymarket_mid": 0.23,
+   "polymarket_liquidity": 67862
+  },
+  {
+   "match_id": 3960240,
+   "sport": "basketball",
+   "league": "NBA",
+   "match": "Brooklyn Nets vs New Orleans Pelicans",
+   "kickoff": "2026-12-26T23:00:00Z",
+   "pick": "home",
+   "odds": 1.8,
+   "model_prob": 0.578,
+   "elo_prob": 0.661,
+   "blended_prob": 0.619,
+   "ev": 0.115,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-25T10:28:19+09:00",
+   "url": "https://live2sport.com/Basketball.php/Brooklyn-Nets---New-Orleans-Pelicans/96516/"
   }
  ],
  "arb_watch": [
@@ -872,6 +958,148 @@
      "pm_liquidity": 28569,
      "polymarket_url": "https://polymarket.com/event/elc-cha-sot-2026-12-26",
      "url": "https://live2sport.com/Soccer.php/Charlton-Athletic---Southampton/3559506/"
+    }
+   ]
+  },
+  {
+   "scanned_at": "2026-12-25T10:28:45+09:00",
+   "horizon_hours": 96,
+   "candidates": 61,
+   "pm_found": 49,
+   "full_priced": 45,
+   "arb_count": 0,
+   "under_101": 0,
+   "under_102": 14,
+   "min_sum": 1.01,
+   "median_sum": 1.02,
+   "pm_cheaper_ratio": 0.908,
+   "pm_cheaper_sides": 118,
+   "sides_compared": 130,
+   "closest": [
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Everton vs Sunderland",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 1.87,
+      "draw": 3.5,
+      "away": 4.43
+     },
+     "pm_ask": {
+      "home": 0.52,
+      "draw": 0.28,
+      "away": 0.21
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 473748,
+     "polymarket_url": "https://polymarket.com/event/epl-eve-sun-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Everton---Sunderland/96608/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Fulham vs Brighton & Hove Albion",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 4.05,
+      "draw": 3.71,
+      "away": 1.89
+     },
+     "pm_ask": {
+      "home": 0.23,
+      "draw": 0.26,
+      "away": 0.52
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 475861,
+     "polymarket_url": "https://polymarket.com/event/epl-ful-bri-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Fulham---Brighton-%26-Hove-Albion/457070/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Ipswich Town vs Brentford",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 4.7,
+      "draw": 4.21,
+      "away": 1.68
+     },
+     "pm_ask": {
+      "home": 0.2,
+      "draw": 0.23,
+      "away": 0.58
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 330594,
+     "polymarket_url": "https://polymarket.com/event/epl-ips-bre-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Ipswich-Town---Brentford/488153/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Tottenham Hotspur vs Bournemouth",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 2.24,
+      "draw": 3.57,
+      "away": 3.12
+     },
+     "pm_ask": {
+      "home": 0.43,
+      "draw": 0.28,
+      "away": 0.3
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 377376,
+     "polymarket_url": "https://polymarket.com/event/epl-tot-bou-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Tottenham-Hotspur---Bournemouth/702687/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Hull City vs Liverpool",
+     "kickoff": "2026-12-26T17:30:00Z",
+     "l2s_odds": {
+      "home": 5.69,
+      "draw": 4.54,
+      "away": 1.54
+     },
+     "pm_ask": {
+      "home": 0.16,
+      "draw": 0.22,
+      "away": 0.63
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 543105,
+     "polymarket_url": "https://polymarket.com/event/epl-hul-liv-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Hull-City---Liverpool/310271/"
     }
    ]
   }
