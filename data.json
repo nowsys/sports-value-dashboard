@@ -334,12 +334,12 @@
    "polymarket_ask": 0.25,
    "polymarket_mid": 0.245,
    "polymarket_liquidity": 344712,
-   "last_odds": 3.83,
-   "last_odds_at": "2026-12-25T10:27:50+09:00",
+   "last_odds": 3.73,
+   "last_odds_at": "2026-12-26T10:27:46+09:00",
    "last_odds_status": "prematch",
-   "last_odds_hours_to_kickoff": 42.54,
-   "pre_kickoff_odds": 3.83,
-   "clv_pct": 0.0
+   "last_odds_hours_to_kickoff": 18.54,
+   "pre_kickoff_odds": 3.73,
+   "clv_pct": 2.68
   },
   {
    "match_id": 3957152,
@@ -358,7 +358,10 @@
    "won": null,
    "pnl": null,
    "recorded": "2026-12-25T10:28:05+09:00",
-   "url": "https://live2sport.com/Basketball.php/Minnesota-Timberwolves---Oklahoma-City-Thunder/107838/"
+   "url": "https://live2sport.com/Basketball.php/Minnesota-Timberwolves---Oklahoma-City-Thunder/107838/",
+   "last_odds": 2.39,
+   "last_odds_at": "2026-12-26T10:27:49+09:00",
+   "last_odds_status": "live"
   },
   {
    "match_id": 3960382,
@@ -373,11 +376,14 @@
    "blended_prob": 0.562,
    "ev": 0.264,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "away",
+   "won": false,
+   "pnl": -1.0,
    "recorded": "2026-12-25T10:28:07+09:00",
-   "url": "https://live2sport.com/Basketball.php/Changwon-LG-Sakers---Daegu-KOGAS/182410/"
+   "url": "https://live2sport.com/Basketball.php/Changwon-LG-Sakers---Daegu-KOGAS/182410/",
+   "last_odds": 2.49,
+   "last_odds_at": "2026-12-26T10:27:49+09:00",
+   "last_odds_status": "finished"
   },
   {
    "match_id": 3957422,
@@ -400,7 +406,13 @@
    "polymarket_url": "https://polymarket.com/event/elc-por-wat-2026-12-26",
    "polymarket_ask": 0.24,
    "polymarket_mid": 0.23,
-   "polymarket_liquidity": 67862
+   "polymarket_liquidity": 67862,
+   "last_odds": 3.98,
+   "last_odds_at": "2026-12-26T10:27:49+09:00",
+   "last_odds_status": "prematch",
+   "last_odds_hours_to_kickoff": 13.54,
+   "pre_kickoff_odds": 3.98,
+   "clv_pct": 0.0
   },
   {
    "match_id": 3960240,
@@ -419,7 +431,13 @@
    "won": null,
    "pnl": null,
    "recorded": "2026-12-25T10:28:19+09:00",
-   "url": "https://live2sport.com/Basketball.php/Brooklyn-Nets---New-Orleans-Pelicans/96516/"
+   "url": "https://live2sport.com/Basketball.php/Brooklyn-Nets---New-Orleans-Pelicans/96516/",
+   "last_odds": 1.8,
+   "last_odds_at": "2026-12-26T10:27:49+09:00",
+   "last_odds_status": "prematch",
+   "last_odds_hours_to_kickoff": 21.54,
+   "pre_kickoff_odds": 1.8,
+   "clv_pct": 0.0
   }
  ],
  "arb_watch": [
@@ -1100,6 +1118,145 @@
      "pm_liquidity": 543105,
      "polymarket_url": "https://polymarket.com/event/epl-hul-liv-2026-12-26",
      "url": "https://live2sport.com/Soccer.php/Hull-City---Liverpool/310271/"
+    }
+   ]
+  },
+  {
+   "scanned_at": "2026-12-26T10:28:41+09:00",
+   "horizon_hours": 96,
+   "candidates": 86,
+   "pm_found": 67,
+   "full_priced": 60,
+   "arb_count": 1,
+   "under_101": 2,
+   "under_102": 20,
+   "min_sum": 0.9157,
+   "median_sum": 1.02,
+   "pm_cheaper_ratio": 0.747,
+   "pm_cheaper_sides": 130,
+   "sides_compared": 174,
+   "closest": [
+    {
+     "sum": 0.9157,
+     "sport": "basketball",
+     "league": "Spanish ACB League",
+     "match": "BC Andorra vs Força Lleida CE",
+     "kickoff": "2026-12-27T16:00:00Z",
+     "l2s_odds": {
+      "home": 1.48,
+      "away": 2.52
+     },
+     "pm_ask": {
+      "home": 0.78,
+      "away": 0.24
+     },
+     "best_src": {
+      "home": "L2S",
+      "away": "PM"
+     },
+     "pm_liquidity": 8952,
+     "polymarket_url": "https://polymarket.com/event/bklkl-ryt-lie-2026-12-27",
+     "url": "https://live2sport.com/Basketball.php/BC-Andorra---For%C3%A7a-Lleida-CE/2488729/"
+    },
+    {
+     "sum": 1.0081,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Newcastle United vs Manchester City",
+     "kickoff": "2026-12-26T20:00:00Z",
+     "l2s_odds": {
+      "home": 3.73,
+      "draw": 3.95,
+      "away": 1.91
+     },
+     "pm_ask": {
+      "home": 0.27,
+      "draw": 0.24,
+      "away": 0.5
+     },
+     "best_src": {
+      "home": "L2S",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 764108,
+     "polymarket_url": "https://polymarket.com/event/epl-new-mac-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Newcastle-United---Manchester-City/112285/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Tottenham Hotspur vs Bournemouth",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 2.24,
+      "draw": 3.54,
+      "away": 3.18
+     },
+     "pm_ask": {
+      "home": 0.43,
+      "draw": 0.28,
+      "away": 0.3
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 1006930,
+     "polymarket_url": "https://polymarket.com/event/epl-tot-bou-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Tottenham-Hotspur---Bournemouth/702687/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Hull City vs Liverpool",
+     "kickoff": "2026-12-26T17:30:00Z",
+     "l2s_odds": {
+      "home": 6.08,
+      "draw": 4.7,
+      "away": 1.5
+     },
+     "pm_ask": {
+      "home": 0.15,
+      "draw": 0.2,
+      "away": 0.66
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 1126309,
+     "polymarket_url": "https://polymarket.com/event/epl-hul-liv-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Hull-City---Liverpool/310271/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English League Championship",
+     "match": "Blackburn Rovers vs Birmingham City",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "l2s_odds": {
+      "home": 3.4,
+      "draw": 3.47,
+      "away": 2.09
+     },
+     "pm_ask": {
+      "home": 0.28,
+      "draw": 0.27,
+      "away": 0.46
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 144948,
+     "polymarket_url": "https://polymarket.com/event/elc-bbr-bir-2026-12-26",
+     "url": "https://live2sport.com/Soccer.php/Blackburn-Rovers---Birmingham-City/187588/"
     }
    ]
   }
