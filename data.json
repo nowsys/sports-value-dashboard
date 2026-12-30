@@ -474,9 +474,9 @@
    "blended_prob": 0.376,
    "ev": 0.201,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "draw",
+   "won": false,
+   "pnl": -1.0,
    "recorded": "2026-12-27T10:28:24+09:00",
    "url": "https://live2sport.com/Soccer.php/Derby-County---Sheffield-United/1281420/",
    "polymarket_url": "https://polymarket.com/event/elc-der-she-2026-12-29",
@@ -484,8 +484,8 @@
    "polymarket_mid": 0.29,
    "polymarket_liquidity": 26480,
    "last_odds": 3.29,
-   "last_odds_at": "2026-12-29T10:27:57+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2026-12-30T10:27:56+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 18.28,
    "pre_kickoff_odds": 3.29,
    "clv_pct": -3.04
@@ -503,17 +503,21 @@
    "blended_prob": 0.606,
    "ev": 0.084,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "home",
+   "won": true,
+   "pnl": 0.79,
    "recorded": "2026-12-27T10:28:27+09:00",
    "url": "https://live2sport.com/Basketball.php/Fenerbah%C3%A7e---Panathinaikos/77703/",
    "last_odds": 1.6,
-   "last_odds_at": "2026-12-29T10:27:58+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2026-12-30T10:27:58+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 16.28,
    "pre_kickoff_odds": 1.6,
-   "clv_pct": 11.87
+   "clv_pct": 11.87,
+   "polymarket_url": "https://polymarket.com/event/euroleague-fenerbah-panathin-2026-12-29",
+   "polymarket_ask": 1,
+   "polymarket_mid": 1.0,
+   "polymarket_liquidity": 0
   },
   {
    "match_id": 3959354,
@@ -528,17 +532,18 @@
    "blended_prob": 0.48,
    "ev": 0.296,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "away",
+   "won": false,
+   "pnl": -1.0,
    "recorded": "2026-12-27T10:28:28+09:00",
    "url": "https://live2sport.com/Basketball.php/Baskonia---Valencia/211571/",
    "last_odds": 2.63,
-   "last_odds_at": "2026-12-29T10:27:58+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2026-12-30T10:27:58+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 18.03,
    "pre_kickoff_odds": 2.63,
-   "clv_pct": 2.66
+   "clv_pct": 2.66,
+   "polymarket_url": "https://polymarket.com/event/euroleague-baskonia-valencia-2026-12-29"
   },
   {
    "match_id": 3959356,
@@ -553,17 +558,18 @@
    "blended_prob": 0.384,
    "ev": 0.09,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "away",
+   "won": true,
+   "pnl": 1.84,
    "recorded": "2026-12-27T10:28:29+09:00",
    "url": "https://live2sport.com/Basketball.php/Real-Madrid---Dubai/3599583/",
    "last_odds": 2.8,
-   "last_odds_at": "2026-12-29T10:27:58+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2026-12-30T10:27:58+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 18.53,
    "pre_kickoff_odds": 2.8,
-   "clv_pct": 1.43
+   "clv_pct": 1.43,
+   "polymarket_url": "https://polymarket.com/event/euroleague-madrid-dubai-2026-12-29"
   },
   {
    "match_id": 3960033,
@@ -578,9 +584,9 @@
    "blended_prob": 0.419,
    "ev": 0.166,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "home",
+   "won": false,
+   "pnl": -1.0,
    "recorded": "2026-12-27T10:28:30+09:00",
    "url": "https://live2sport.com/Basketball.php/T%C3%BCrk-Telekom-BK---London-Lions/2568298/",
    "polymarket_url": "https://polymarket.com/event/bkeurocup-tur-lon-2026-12-29",
@@ -588,8 +594,8 @@
    "polymarket_mid": 0.325,
    "polymarket_liquidity": 1408,
    "last_odds": 3.39,
-   "last_odds_at": "2026-12-29T10:27:58+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2026-12-30T10:27:58+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 15.03,
    "pre_kickoff_odds": 3.39,
    "clv_pct": -17.99
@@ -607,9 +613,9 @@
    "blended_prob": 0.409,
    "ev": 0.223,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "home",
+   "won": false,
+   "pnl": -1.0,
    "recorded": "2026-12-27T10:28:31+09:00",
    "url": "https://live2sport.com/Basketball.php/JL-Bourg-en-Bresse---Niners-Chemnitz/3548089/",
    "polymarket_url": "https://polymarket.com/event/bkeurocup-jl-nin-2026-12-29",
@@ -617,8 +623,8 @@
    "polymarket_mid": 0.285,
    "polymarket_liquidity": 1031,
    "last_odds": 3.18,
-   "last_odds_at": "2026-12-29T10:27:58+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2026-12-30T10:27:58+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 17.03,
    "pre_kickoff_odds": 3.18,
    "clv_pct": -5.97
@@ -636,9 +642,9 @@
    "blended_prob": 0.557,
    "ev": 0.12,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "home",
+   "won": true,
+   "pnl": 1.01,
    "recorded": "2026-12-27T10:28:32+09:00",
    "url": "https://live2sport.com/Basketball.php/Venezia---Canarias/1492498/",
    "polymarket_url": "https://polymarket.com/event/bkeurocup-rey-cb2-2026-12-29",
@@ -646,8 +652,8 @@
    "polymarket_mid": 0.46,
    "polymarket_liquidity": 1029,
    "last_odds": 2.05,
-   "last_odds_at": "2026-12-29T10:27:58+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2026-12-30T10:27:58+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 17.53,
    "pre_kickoff_odds": 2.05,
    "clv_pct": -1.95
@@ -674,12 +680,12 @@
    "polymarket_ask": 0.27,
    "polymarket_mid": 0.265,
    "polymarket_liquidity": 126032,
-   "last_odds": 3.49,
-   "last_odds_at": "2026-12-29T10:28:00+09:00",
+   "last_odds": 3.68,
+   "last_odds_at": "2026-12-30T10:27:59+09:00",
    "last_odds_status": "prematch",
-   "last_odds_hours_to_kickoff": 42.03,
-   "pre_kickoff_odds": 3.49,
-   "clv_pct": 2.58
+   "last_odds_hours_to_kickoff": 18.03,
+   "pre_kickoff_odds": 3.68,
+   "clv_pct": -2.72
   },
   {
    "match_id": 3960159,
@@ -703,12 +709,12 @@
    "polymarket_ask": 0.47,
    "polymarket_mid": 0.43,
    "polymarket_liquidity": 1884,
-   "last_odds": 2.15,
-   "last_odds_at": "2026-12-29T10:28:01+09:00",
+   "last_odds": 1.89,
+   "last_odds_at": "2026-12-30T10:28:01+09:00",
    "last_odds_status": "prematch",
-   "last_odds_hours_to_kickoff": 39.53,
-   "pre_kickoff_odds": 2.15,
-   "clv_pct": 0.47
+   "last_odds_hours_to_kickoff": 15.53,
+   "pre_kickoff_odds": 1.89,
+   "clv_pct": 14.29
   },
   {
    "match_id": 3962449,
@@ -727,7 +733,10 @@
    "won": null,
    "pnl": null,
    "recorded": "2026-12-29T10:28:15+09:00",
-   "url": "https://live2sport.com/Basketball.php/Charlotte-Hornets---Orlando-Magic/91651/"
+   "url": "https://live2sport.com/Basketball.php/Charlotte-Hornets---Orlando-Magic/91651/",
+   "last_odds": 1.89,
+   "last_odds_at": "2026-12-30T10:28:01+09:00",
+   "last_odds_status": "live"
   },
   {
    "match_id": 3962452,
@@ -746,7 +755,10 @@
    "won": null,
    "pnl": null,
    "recorded": "2026-12-29T10:28:16+09:00",
-   "url": "https://live2sport.com/Basketball.php/Dallas-Mavericks---Miami-Heat/199288/"
+   "url": "https://live2sport.com/Basketball.php/Dallas-Mavericks---Miami-Heat/199288/",
+   "last_odds": 2.15,
+   "last_odds_at": "2026-12-30T10:28:01+09:00",
+   "last_odds_status": "live"
   },
   {
    "match_id": 3962074,
@@ -765,7 +777,78 @@
    "won": null,
    "pnl": null,
    "recorded": "2026-12-29T10:28:17+09:00",
-   "url": "https://live2sport.com/Basketball.php/Portland-Trail-Blazers---Brooklyn-Nets/103452/"
+   "url": "https://live2sport.com/Basketball.php/Portland-Trail-Blazers---Brooklyn-Nets/103452/",
+   "last_odds": 3.8,
+   "last_odds_at": "2026-12-30T10:28:01+09:00",
+   "last_odds_status": "prematch",
+   "last_odds_hours_to_kickoff": 1.53,
+   "pre_kickoff_odds": 3.8,
+   "clv_pct": -16.58
+  },
+  {
+   "match_id": 3960160,
+   "sport": "basketball",
+   "league": "Eurocup",
+   "match": "U BT Cluj-Napoca vs Skyliners Frankfurt",
+   "kickoff": "2026-12-30T17:00:00Z",
+   "pick": "away",
+   "odds": 2.98,
+   "model_prob": 0.352,
+   "elo_prob": 0.375,
+   "blended_prob": 0.363,
+   "ev": 0.083,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-30T10:28:15+09:00",
+   "url": "https://live2sport.com/Basketball.php/U-BT-Cluj-Napoca---Skyliners-Frankfurt/3960160/",
+   "polymarket_url": "https://polymarket.com/event/bkeurocup-fc-sky-2026-12-30",
+   "polymarket_ask": 0.31,
+   "polymarket_mid": 0.295,
+   "polymarket_liquidity": 10465
+  },
+  {
+   "match_id": 3962812,
+   "sport": "basketball",
+   "league": "NBA",
+   "match": "Oklahoma City Thunder vs Miami Heat",
+   "kickoff": "2027-01-01T01:00:00Z",
+   "pick": "home",
+   "odds": 1.93,
+   "model_prob": 0.523,
+   "elo_prob": 0.638,
+   "blended_prob": 0.58,
+   "ev": 0.12,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-30T10:28:19+09:00",
+   "url": "https://live2sport.com/Basketball.php/Oklahoma-City-Thunder---Miami-Heat/100126/"
+  },
+  {
+   "match_id": 3960913,
+   "sport": "soccer",
+   "league": "English League Championship",
+   "match": "Burnley vs Sheffield United",
+   "kickoff": "2027-01-01T17:30:00Z",
+   "pick": "home",
+   "odds": 2.91,
+   "model_prob": 0.374,
+   "elo_prob": 0.412,
+   "blended_prob": 0.393,
+   "ev": 0.144,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2026-12-30T10:28:32+09:00",
+   "url": "https://live2sport.com/Soccer.php/Burnley---Sheffield-United/1877893/",
+   "polymarket_url": "https://polymarket.com/event/elc-bur-she-2027-01-01",
+   "polymarket_ask": 0.31,
+   "polymarket_mid": 0.305,
+   "polymarket_liquidity": 33644
   }
  ],
  "arb_watch": [
@@ -2008,6 +2091,145 @@
      "pm_liquidity": 135611,
      "polymarket_url": "https://polymarket.com/event/elc-nor-cha-2026-12-29",
      "url": "https://live2sport.com/Soccer.php/Norwich-City---Charlton-Athletic/414896/"
+    }
+   ]
+  },
+  {
+   "scanned_at": "2026-12-30T10:28:57+09:00",
+   "horizon_hours": 96,
+   "candidates": 66,
+   "pm_found": 56,
+   "full_priced": 55,
+   "arb_count": 0,
+   "under_101": 3,
+   "under_102": 23,
+   "min_sum": 1.0,
+   "median_sum": 1.02,
+   "pm_cheaper_ratio": 0.933,
+   "pm_cheaper_sides": 139,
+   "sides_compared": 149,
+   "closest": [
+    {
+     "sum": 1.0,
+     "sport": "soccer",
+     "league": "English League Championship",
+     "match": "Millwall vs Wolverhampton Wanderers",
+     "kickoff": "2027-01-01T12:30:00Z",
+     "l2s_odds": {
+      "home": 3.67,
+      "draw": 3.61,
+      "away": 1.95
+     },
+     "pm_ask": {
+      "home": 0.27,
+      "draw": 0.26,
+      "away": 0.47
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 46639,
+     "polymarket_url": "https://polymarket.com/event/elc-mil-wol-2027-01-01",
+     "url": "https://live2sport.com/Soccer.php/Millwall---Wolverhampton-Wanderers/222855/"
+    },
+    {
+     "sum": 1.0064,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Aston Villa vs Liverpool",
+     "kickoff": "2026-12-30T20:15:00Z",
+     "l2s_odds": {
+      "home": 2.53,
+      "draw": 3.9,
+      "away": 2.55
+     },
+     "pm_ask": {
+      "home": 0.38,
+      "draw": 0.26,
+      "away": 0.37
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "L2S",
+      "away": "PM"
+     },
+     "pm_liquidity": 703638,
+     "polymarket_url": "https://polymarket.com/event/epl-ast-liv-2026-12-30",
+     "url": "https://live2sport.com/Soccer.php/Aston-Villa---Liverpool/232367/"
+    },
+    {
+     "sum": 1.0095,
+     "sport": "basketball",
+     "league": "Spanish ACB League",
+     "match": "CB Breogán vs Básquet Coruña",
+     "kickoff": "2026-12-30T17:00:00Z",
+     "l2s_odds": {
+      "home": 1.26,
+      "away": 3.71
+     },
+     "pm_ask": {
+      "home": 0.74,
+      "away": 0.27
+     },
+     "best_src": {
+      "home": "PM",
+      "away": "L2S"
+     },
+     "pm_liquidity": 13198,
+     "polymarket_url": "https://polymarket.com/event/bkligend-cb-bas4-2026-12-30",
+     "url": "https://live2sport.com/Basketball.php/CB-Breog%C3%A1n---B%C3%A1squet-Coru%C3%B1a/431880/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Manchester United vs Sunderland",
+     "kickoff": "2026-12-30T19:30:00Z",
+     "l2s_odds": {
+      "home": 1.58,
+      "draw": 4.39,
+      "away": 5.48
+     },
+     "pm_ask": {
+      "home": 0.62,
+      "draw": 0.22,
+      "away": 0.17
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 865269,
+     "polymarket_url": "https://polymarket.com/event/epl-mun-sun-2026-12-30",
+     "url": "https://live2sport.com/Soccer.php/Manchester-United---Sunderland/197979/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Newcastle United vs Nottingham Forest",
+     "kickoff": "2026-12-30T19:30:00Z",
+     "l2s_odds": {
+      "home": 2.1,
+      "draw": 3.58,
+      "away": 3.46
+     },
+     "pm_ask": {
+      "home": 0.46,
+      "draw": 0.27,
+      "away": 0.28
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 758043,
+     "polymarket_url": "https://polymarket.com/event/epl-new-not-2026-12-30",
+     "url": "https://live2sport.com/Soccer.php/Newcastle-United---Nottingham-Forest/931734/"
     }
    ]
   }
