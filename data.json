@@ -834,8 +834,8 @@
    "recorded": "2026-12-30T10:28:19+09:00",
    "url": "https://live2sport.com/Basketball.php/Oklahoma-City-Thunder---Miami-Heat/100126/",
    "last_odds": 1.84,
-   "last_odds_at": "2026-12-31T10:28:10+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2027-01-01T10:27:46+09:00",
+   "last_odds_status": "live",
    "last_odds_hours_to_kickoff": 23.53,
    "pre_kickoff_odds": 1.84,
    "clv_pct": 4.89
@@ -862,12 +862,58 @@
    "polymarket_ask": 0.31,
    "polymarket_mid": 0.305,
    "polymarket_liquidity": 33644,
-   "last_odds": 3.1,
-   "last_odds_at": "2026-12-31T10:28:11+09:00",
+   "last_odds": 3.14,
+   "last_odds_at": "2027-01-01T10:27:47+09:00",
    "last_odds_status": "prematch",
-   "last_odds_hours_to_kickoff": 40.03,
-   "pre_kickoff_odds": 3.1,
-   "clv_pct": -6.13
+   "last_odds_hours_to_kickoff": 16.04,
+   "pre_kickoff_odds": 3.14,
+   "clv_pct": -7.32
+  },
+  {
+   "match_id": 3961098,
+   "sport": "soccer",
+   "league": "French Ligue 1",
+   "match": "Le Mans vs Lyon",
+   "kickoff": "2027-01-03T14:00:00Z",
+   "pick": "home",
+   "odds": 3.83,
+   "model_prob": 0.245,
+   "elo_prob": 0.449,
+   "blended_prob": 0.347,
+   "ev": 0.329,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2027-01-01T10:28:13+09:00",
+   "url": "https://live2sport.com/Soccer.php/Le-Mans---Lyon/3961098/",
+   "polymarket_url": "https://polymarket.com/event/fl1-lmf-lyo-2027-01-03",
+   "polymarket_ask": 0.25,
+   "polymarket_mid": 0.245,
+   "polymarket_liquidity": 91571
+  },
+  {
+   "match_id": 3964300,
+   "sport": "basketball",
+   "league": "Spanish ACB League",
+   "match": "Barcelona vs Baskonia",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pick": "away",
+   "odds": 2.56,
+   "model_prob": 0.356,
+   "elo_prob": 0.488,
+   "blended_prob": 0.422,
+   "ev": 0.08,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2027-01-01T10:28:15+09:00",
+   "url": "https://live2sport.com/Basketball.php/Barcelona---Baskonia/110202/",
+   "polymarket_url": "https://polymarket.com/event/bkligend-bar-sas-2027-01-03",
+   "polymarket_ask": 0.39,
+   "polymarket_mid": 0.335,
+   "polymarket_liquidity": 1192
   }
  ],
  "arb_watch": [
@@ -2391,6 +2437,142 @@
      "pm_liquidity": 70879,
      "polymarket_url": "https://polymarket.com/event/elc-der-bbr-2027-01-01",
      "url": "https://live2sport.com/Soccer.php/Derby-County---Blackburn-Rovers/181522/"
+    }
+   ]
+  },
+  {
+   "scanned_at": "2027-01-01T10:28:44+09:00",
+   "horizon_hours": 96,
+   "candidates": 67,
+   "pm_found": 56,
+   "full_priced": 54,
+   "arb_count": 2,
+   "under_101": 4,
+   "under_102": 22,
+   "min_sum": 0.8189,
+   "median_sum": 1.02,
+   "pm_cheaper_ratio": 0.923,
+   "pm_cheaper_sides": 143,
+   "sides_compared": 155,
+   "closest": [
+    {
+     "sum": 0.8189,
+     "sport": "basketball",
+     "league": "NBA",
+     "match": "Houston Rockets vs Dallas Mavericks",
+     "kickoff": "2027-01-02T01:30:00Z",
+     "l2s_odds": {
+      "home": 1.09,
+      "away": 7.2
+     },
+     "pm_ask": {
+      "home": 0.68,
+      "away": 0.33
+     },
+     "best_src": {
+      "home": "PM",
+      "away": "L2S"
+     },
+     "pm_liquidity": 34183,
+     "polymarket_url": "https://polymarket.com/event/nba-dal-atl-2027-01-02",
+     "url": "https://live2sport.com/Basketball.php/Houston-Rockets---Dallas-Mavericks/99412/"
+    },
+    {
+     "sum": 0.8761,
+     "sport": "basketball",
+     "league": "Spanish ACB League",
+     "match": "BC Andorra vs San Pablo Burgos",
+     "kickoff": "2027-01-03T11:30:00Z",
+     "l2s_odds": {
+      "home": 1.65,
+      "away": 2.16
+     },
+     "pm_ask": {
+      "home": 0.8,
+      "away": 0.27
+     },
+     "best_src": {
+      "home": "L2S",
+      "away": "PM"
+     },
+     "pm_liquidity": 3123,
+     "polymarket_url": "https://polymarket.com/event/bkbbl-mit-pho-2027-01-03",
+     "url": "https://live2sport.com/Basketball.php/BC-Andorra---San-Pablo-Burgos/1283920/"
+    },
+    {
+     "sum": 1.0,
+     "sport": "soccer",
+     "league": "Spanish LaLiga",
+     "match": "Celta de Vigo vs Deportivo A Coruña",
+     "kickoff": "2027-01-03T20:00:00Z",
+     "l2s_odds": {
+      "home": 1.91,
+      "draw": 3.53,
+      "away": 4.16
+     },
+     "pm_ask": {
+      "home": 0.5,
+      "draw": 0.28,
+      "away": 0.22
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 105800,
+     "polymarket_url": "https://polymarket.com/event/lal-cel-dep-2027-01-03",
+     "url": "https://live2sport.com/Soccer.php/Celta-de-Vigo---Deportivo-A-Coru%C3%B1a/107898/"
+    },
+    {
+     "sum": 1.005,
+     "sport": "soccer",
+     "league": "Spanish LaLiga",
+     "match": "Real Madrid vs Getafe",
+     "kickoff": "2027-01-03T15:15:00Z",
+     "l2s_odds": {
+      "home": 1.08,
+      "draw": 12.18,
+      "away": 24.83
+     },
+     "pm_ask": {
+      "home": 0.9,
+      "draw": 0.07,
+      "away": 0.035
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 348917,
+     "polymarket_url": "https://polymarket.com/event/lal-rea-get-2027-01-03",
+     "url": "https://live2sport.com/Soccer.php/Real-Madrid---Getafe/209297/"
+    },
+    {
+     "sum": 1.01,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Leeds United vs Everton",
+     "kickoff": "2027-01-01T20:00:00Z",
+     "l2s_odds": {
+      "home": 1.81,
+      "draw": 3.6,
+      "away": 4.69
+     },
+     "pm_ask": {
+      "home": 0.54,
+      "draw": 0.27,
+      "away": 0.2
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 708911,
+     "polymarket_url": "https://polymarket.com/event/epl-lee-eve-2027-01-01",
+     "url": "https://live2sport.com/Soccer.php/Leeds-United---Everton/171821/"
     }
    ]
   }
