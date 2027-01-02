@@ -828,17 +828,21 @@
    "blended_prob": 0.58,
    "ev": 0.12,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "home",
+   "won": true,
+   "pnl": 0.93,
    "recorded": "2026-12-30T10:28:19+09:00",
    "url": "https://live2sport.com/Basketball.php/Oklahoma-City-Thunder---Miami-Heat/100126/",
    "last_odds": 1.84,
-   "last_odds_at": "2027-01-01T10:27:46+09:00",
-   "last_odds_status": "live",
+   "last_odds_at": "2027-01-02T10:27:51+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 23.53,
    "pre_kickoff_odds": 1.84,
-   "clv_pct": 4.89
+   "clv_pct": 4.89,
+   "polymarket_url": "https://polymarket.com/event/nba-sas-was-2027-01-01",
+   "polymarket_ask": 1,
+   "polymarket_mid": 1.0,
+   "polymarket_liquidity": 104766
   },
   {
    "match_id": 3960913,
@@ -853,9 +857,9 @@
    "blended_prob": 0.393,
    "ev": 0.144,
    "stake": 1,
-   "result": null,
-   "won": null,
-   "pnl": null,
+   "result": "home",
+   "won": true,
+   "pnl": 1.91,
    "recorded": "2026-12-30T10:28:32+09:00",
    "url": "https://live2sport.com/Soccer.php/Burnley---Sheffield-United/1877893/",
    "polymarket_url": "https://polymarket.com/event/elc-bur-she-2027-01-01",
@@ -863,8 +867,8 @@
    "polymarket_mid": 0.305,
    "polymarket_liquidity": 33644,
    "last_odds": 3.14,
-   "last_odds_at": "2027-01-01T10:27:47+09:00",
-   "last_odds_status": "prematch",
+   "last_odds_at": "2027-01-02T10:27:53+09:00",
+   "last_odds_status": "finished",
    "last_odds_hours_to_kickoff": 16.04,
    "pre_kickoff_odds": 3.14,
    "clv_pct": -7.32
@@ -890,7 +894,13 @@
    "polymarket_url": "https://polymarket.com/event/fl1-lmf-lyo-2027-01-03",
    "polymarket_ask": 0.25,
    "polymarket_mid": 0.245,
-   "polymarket_liquidity": 91571
+   "polymarket_liquidity": 91571,
+   "last_odds": 3.88,
+   "last_odds_at": "2027-01-02T10:27:55+09:00",
+   "last_odds_status": "prematch",
+   "last_odds_hours_to_kickoff": 36.53,
+   "pre_kickoff_odds": 3.88,
+   "clv_pct": -1.29
   },
   {
    "match_id": 3964300,
@@ -913,7 +923,32 @@
    "polymarket_url": "https://polymarket.com/event/bkligend-bar-sas-2027-01-03",
    "polymarket_ask": 0.39,
    "polymarket_mid": 0.335,
-   "polymarket_liquidity": 1192
+   "polymarket_liquidity": 1192,
+   "last_odds": 2.51,
+   "last_odds_at": "2027-01-02T10:27:56+09:00",
+   "last_odds_status": "prematch",
+   "last_odds_hours_to_kickoff": 40.53,
+   "pre_kickoff_odds": 2.51,
+   "clv_pct": 1.99
+  },
+  {
+   "match_id": 3964750,
+   "sport": "basketball",
+   "league": "NBA",
+   "match": "Indiana Pacers vs Minnesota Timberwolves",
+   "kickoff": "2027-01-03T00:00:00Z",
+   "pick": "home",
+   "odds": 2.13,
+   "model_prob": 0.463,
+   "elo_prob": 0.633,
+   "blended_prob": 0.548,
+   "ev": 0.167,
+   "stake": 1,
+   "result": null,
+   "won": null,
+   "pnl": null,
+   "recorded": "2027-01-02T10:28:13+09:00",
+   "url": "https://live2sport.com/Basketball.php/Indiana-Pacers---Minnesota-Timberwolves/108274/"
   }
  ],
  "arb_watch": [
@@ -2573,6 +2608,145 @@
      "pm_liquidity": 708911,
      "polymarket_url": "https://polymarket.com/event/epl-lee-eve-2027-01-01",
      "url": "https://live2sport.com/Soccer.php/Leeds-United---Everton/171821/"
+    }
+   ]
+  },
+  {
+   "scanned_at": "2027-01-02T10:28:55+09:00",
+   "horizon_hours": 96,
+   "candidates": 74,
+   "pm_found": 50,
+   "full_priced": 49,
+   "arb_count": 1,
+   "under_101": 5,
+   "under_102": 15,
+   "min_sum": 0.8788,
+   "median_sum": 1.02,
+   "pm_cheaper_ratio": 0.915,
+   "pm_cheaper_sides": 129,
+   "sides_compared": 141,
+   "closest": [
+    {
+     "sum": 0.8788,
+     "sport": "basketball",
+     "league": "Spanish ACB League",
+     "match": "BC Andorra vs San Pablo Burgos",
+     "kickoff": "2027-01-03T11:30:00Z",
+     "l2s_odds": {
+      "home": 1.67,
+      "away": 2.13
+     },
+     "pm_ask": {
+      "home": 0.79,
+      "away": 0.28
+     },
+     "best_src": {
+      "home": "L2S",
+      "away": "PM"
+     },
+     "pm_liquidity": 2177,
+     "polymarket_url": "https://polymarket.com/event/bkbbl-mit-pho-2027-01-03",
+     "url": "https://live2sport.com/Basketball.php/BC-Andorra---San-Pablo-Burgos/1283920/"
+    },
+    {
+     "sum": 1.0,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Sunderland vs Hull City",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "l2s_odds": {
+      "home": 2.02,
+      "draw": 3.28,
+      "away": 4.14
+     },
+     "pm_ask": {
+      "home": 0.48,
+      "draw": 0.3,
+      "away": 0.22
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 883839,
+     "polymarket_url": "https://polymarket.com/event/epl-sun-hul-2027-01-02",
+     "url": "https://live2sport.com/Soccer.php/Sunderland---Hull-City/334005/"
+    },
+    {
+     "sum": 1.0067,
+     "sport": "soccer",
+     "league": "English Premier League",
+     "match": "Everton vs Aston Villa",
+     "kickoff": "2027-01-05T19:30:00Z",
+     "l2s_odds": {
+      "home": 2.86,
+      "draw": 3.51,
+      "away": 2.4
+     },
+     "pm_ask": {
+      "home": 0.32,
+      "draw": 0.27,
+      "away": 0.44
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "PM",
+      "away": "L2S"
+     },
+     "pm_liquidity": 63059,
+     "polymarket_url": "https://polymarket.com/event/epl-eve-ast-2027-01-05",
+     "url": "https://live2sport.com/Soccer.php/Everton---Aston-Villa/211222/"
+    },
+    {
+     "sum": 1.0073,
+     "sport": "soccer",
+     "league": "French Ligue 1",
+     "match": "Lorient vs Auxerre",
+     "kickoff": "2027-01-02T20:00:00Z",
+     "l2s_odds": {
+      "home": 1.62,
+      "draw": 3.89,
+      "away": 5.67
+     },
+     "pm_ask": {
+      "home": 0.62,
+      "draw": 0.24,
+      "away": 0.15
+     },
+     "best_src": {
+      "home": "L2S",
+      "draw": "PM",
+      "away": "PM"
+     },
+     "pm_liquidity": 547145,
+     "polymarket_url": "https://polymarket.com/event/fl1-lor-aja-2027-01-02",
+     "url": "https://live2sport.com/Soccer.php/Lorient---Auxerre/1322921/"
+    },
+    {
+     "sum": 1.0076,
+     "sport": "soccer",
+     "league": "Italian Serie A",
+     "match": "Genoa vs Monza",
+     "kickoff": "2027-01-05T17:30:00Z",
+     "l2s_odds": {
+      "home": 2.32,
+      "draw": 3.36,
+      "away": 3.07
+     },
+     "pm_ask": {
+      "home": 0.4,
+      "draw": 0.3,
+      "away": 0.31
+     },
+     "best_src": {
+      "home": "PM",
+      "draw": "L2S",
+      "away": "PM"
+     },
+     "pm_liquidity": 30015,
+     "polymarket_url": "https://polymarket.com/event/sea-gen-mon-2027-01-05",
+     "url": "https://live2sport.com/Soccer.php/Genoa---Monza/2981883/"
     }
    ]
   }
